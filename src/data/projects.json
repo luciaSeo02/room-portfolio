@@ -529,7 +529,7 @@
         "es": "Premiado como Mejor Trabajo de Fin de Grado de temática gallega"
       }
     ],
-    "mainImage": "assets/projects/larapetas01.png",
+    "mainImage": "assets/projects/larapetasImg03.png",
     "media": [
       { "type": "image", "src": "assets/projects/larapetasImg01.png" },
       { "type": "image", "src": "assets/projects/larapetasImg02.png" },
@@ -740,7 +740,7 @@
         "es": "Composición para impacto emocional"
       }
     ],
-    "mainImage": "assets/projects/valentines01.png",
+    "mainImage": "assets/projects/valentinesImg01.png",
     "media": [
       { "type": "image", "src": "assets/projects/valentinesImg01.png" },
       { "type": "image", "src": "assets/projects/valentinesImg02.png" },

@@ -15,8 +15,8 @@ export default function Hero() {
 
   const hour = new Date().getHours();
   const isDay = hour >= 7 && hour < 19;
-  const posterDay = "/assets/renderDay02.png";
-  const posterNight = "/assets/renderNight02.png";
+  const posterDay = "/assets/renderDay02.webp";
+  const posterNight = "/assets/renderNight02.webp";
   const poster = isDay ? posterDay : posterNight;
 
   const labels = {
@@ -84,15 +84,12 @@ export default function Hero() {
         }`}
       >
         {!active3D ? (
-          <picture>
-            <source srcSet={poster} type="image/webp" />
-            <img
-              src={poster}
-              alt="Setup poster"
-              className="w-full h-full object-cover"
-              loading="lazy"
-            />
-          </picture>
+          <img
+            src={poster}
+            alt="Setup poster"
+            className="w-full h-full object-cover"
+            fetchPriority="high"
+          />
         ) : (
           <Suspense fallback={null}>
             <ThreeScene active3D={active3D} onObjectClick={handleObjectClick} />

@@ -95,7 +95,7 @@ export default function About() {
             className="flex-shrink-0 mb-10 md:mb-0 md:mr-6"
           >
             <motion.img
-              src="/assets/me2.jpg"
+              src="/assets/me2.webp"
               alt="Lucía"
               className="w-60 h-60 md:w-80 md:h-80 rounded-full object-cover shadow-2xl border-4 border-white
              select-none pointer-events-none"

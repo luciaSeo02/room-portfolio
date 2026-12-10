@@ -42,7 +42,7 @@ export default function ProjectGallery({ media = [], title }) {
           src={getMediaSrc(mediaForLightbox[0].src)}
           poster={getMediaSrc(
             mediaForLightbox[0].poster ||
-              "/assets/projects/video-placeholder.png",
+              "/assets/projects/video-placeholder.webp",
           )}
           controls
           className="w-full rounded-lg shadow aspect-video"
@@ -133,7 +133,7 @@ export default function ProjectGallery({ media = [], title }) {
                 <>
                   <img
                     src={getMediaSrc(
-                      item.poster || "/assets/projects/video-placeholder.png",
+                      item.poster || "/assets/projects/video-placeholder.webp",
                     )}
                     alt={`${title} video thumbnail ${i + 1}`}
                     className="w-full h-full object-cover"

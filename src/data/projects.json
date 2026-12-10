@@ -54,15 +54,15 @@
         "url": "https://devjournal-pi.vercel.app/"
       }
     ],
-    "mainImage": "/assets/projects/devjournal01.png",
+    "mainImage": "/assets/projects/devjournal01.webp",
     "media": [
       {
         "type": "image",
-        "src": "/assets/projects/devjournal01.png"
+        "src": "/assets/projects/devjournal01.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/devjournal02.png"
+        "src": "/assets/projects/devjournal02.webp"
       }
     ],
     "category": "Web"
@@ -115,19 +115,19 @@
         "url": "https://github.com/luciaSeo02/Room-Portfolio"
       }
     ],
-    "mainImage": "og-image.png",
+    "mainImage": "/og-image.png",
     "media": [
       {
         "type": "image",
-        "src": "/assets/projects/portfolioImg02.png"
+        "src": "/assets/projects/portfolioImg02.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/portfolioImg01.png"
+        "src": "/assets/projects/portfolioImg01.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/portfolioImg03.png"
+        "src": "/assets/projects/portfolioImg03.webp"
       }
     ],
     "category": "Web"
@@ -186,12 +186,12 @@
         "url": "https://github.com/luciaSeo02/hackathonesFront"
       }
     ],
-    "mainImage": "/assets/projects/hackathonPoster.png",
+    "mainImage": "/assets/projects/hackathonPoster.webp",
     "media": [
       {
         "type": "video",
         "src": "/assets/projects/hackathonWalkthrough.mp4",
-        "poster": "/assets/projects/hackathonPoster.png"
+        "poster": "/assets/projects/hackathonPoster.webp"
       }
     ],
     "tags": ["React", "SQL", "Nodejs", "Tailwind", "JavaScript"],
@@ -262,12 +262,12 @@
         "url": "https://luciaseo02.github.io/parejasemoji/"
       }
     ],
-    "mainImage": "/assets/projects/parejasEmoji01.png",
+    "mainImage": "/assets/projects/parejasEmoji01.webp",
     "media": [
       {
         "type": "video",
         "src": "/assets/projects/emojiWalkthrough.mp4",
-        "poster": "/assets/projects/parejasEmoji01.png"
+        "poster": "/assets/projects/parejasEmoji01.webp"
       }
     ],
     "tags": ["JavaScript", "HTML", "CSS"],
@@ -311,24 +311,24 @@
         "es": "Render y postproducción con DaVinci Resolve"
       }
     ],
-    "mainImage": "/assets/projects/shinChan01.png",
+    "mainImage": "/assets/projects/shinChan01.webp",
     "media": [
-      { "type": "image", "src": "/assets/projects/shinchanImg01.png" },
-      { "type": "image", "src": "/assets/projects/shinchanImg02.png" },
-      { "type": "image", "src": "/assets/projects/shinchanImg03.png" },
-      { "type": "image", "src": "/assets/projects/shinchanImg04.png" },
-      { "type": "image", "src": "/assets/projects/shinchanImg05.png" },
-      { "type": "image", "src": "/assets/projects/shinchanImg06.png" },
-      { "type": "image", "src": "/assets/projects/shinchanImg07.png" },
+      { "type": "image", "src": "/assets/projects/shinchanImg01.webp" },
+      { "type": "image", "src": "/assets/projects/shinchanImg02.webp" },
+      { "type": "image", "src": "/assets/projects/shinchanImg03.webp" },
+      { "type": "image", "src": "/assets/projects/shinchanImg04.webp" },
+      { "type": "image", "src": "/assets/projects/shinchanImg05.webp" },
+      { "type": "image", "src": "/assets/projects/shinchanImg06.webp" },
+      { "type": "image", "src": "/assets/projects/shinchanImg07.webp" },
       {
         "type": "video",
         "src": "/assets/projects/shinchanVideo01.mp4",
-        "poster": "/assets/projects/shinchanPoster01.png"
+        "poster": "/assets/projects/shinchanPoster01.webp"
       },
       {
         "type": "video",
         "src": "/assets/projects/shinchanVideo02.mp4",
-        "poster": "/assets/projects/shinchanPoster02.png"
+        "poster": "/assets/projects/shinchanPoster02.webp"
       }
     ],
     "tags": ["Blender", "Davinci Resolve", "Adobe Photoshop", "Zbrush"],
@@ -372,15 +372,15 @@
         "es": "Postprocesado y corrección de color en DaVinci Resolve"
       }
     ],
-    "mainImage": "/assets/projects/bathroom01.png",
+    "mainImage": "/assets/projects/bathroom01.webp",
     "media": [
-      { "type": "image", "src": "/assets/projects/bathroomImg01.png" },
-      { "type": "image", "src": "/assets/projects/bathroomImg02.png" },
-      { "type": "image", "src": "/assets/projects/bathroomImg03.png" },
-      { "type": "image", "src": "/assets/projects/bathroomImg04.png" },
-      { "type": "image", "src": "/assets/projects/bathroomImg05.png" },
-      { "type": "image", "src": "/assets/projects/bathroomImg06.png" },
-      { "type": "image", "src": "/assets/projects/bathroomImg07.png" }
+      { "type": "image", "src": "/assets/projects/bathroomImg01.webp" },
+      { "type": "image", "src": "/assets/projects/bathroomImg02.webp" },
+      { "type": "image", "src": "/assets/projects/bathroomImg03.webp" },
+      { "type": "image", "src": "/assets/projects/bathroomImg04.webp" },
+      { "type": "image", "src": "/assets/projects/bathroomImg05.webp" },
+      { "type": "image", "src": "/assets/projects/bathroomImg06.webp" },
+      { "type": "image", "src": "/assets/projects/bathroomImg07.webp" }
     ],
     "tags": ["Blender", "Davinci Resolve", "Adobe Photoshop"],
     "category": "3D"
@@ -427,16 +427,16 @@
         "es": "Renderizado y postprocesado"
       }
     ],
-    "mainImage": "/assets/projects/bedroom01.png",
+    "mainImage": "/assets/projects/bedroom01.webp",
     "media": [
-      { "type": "image", "src": "/assets/projects/bedroomImg01.png" },
-      { "type": "image", "src": "/assets/projects/bedroomImg02.png" },
-      { "type": "image", "src": "/assets/projects/bedroomImg03.png" },
-      { "type": "image", "src": "/assets/projects/bedroomImg04.png" },
+      { "type": "image", "src": "/assets/projects/bedroomImg01.webp" },
+      { "type": "image", "src": "/assets/projects/bedroomImg02.webp" },
+      { "type": "image", "src": "/assets/projects/bedroomImg03.webp" },
+      { "type": "image", "src": "/assets/projects/bedroomImg04.webp" },
       {
         "type": "video",
         "src": "/assets/projects/bedroomVideo.mp4",
-        "poster": "/assets/projects/bedroomPoster.png"
+        "poster": "/assets/projects/bedroomPoster.webp"
       }
     ],
     "tags": ["Blender", "Davinci Resolve", "Adobe Photoshop"],
@@ -480,13 +480,13 @@
         "es": "Flujo de trabajo eficiente equilibrando realismo y simplicidad"
       }
     ],
-    "mainImage": "/assets/projects/superMarket01.png",
+    "mainImage": "/assets/projects/superMarket01.webp",
     "media": [
-      { "type": "image", "src": "/assets/projects/superMarketImg01.png" },
-      { "type": "image", "src": "/assets/projects/superMarketImg02.png" },
-      { "type": "image", "src": "/assets/projects/superMarketImg03.png" },
-      { "type": "image", "src": "/assets/projects/superMarketImg04.png" },
-      { "type": "image", "src": "/assets/projects/superMarketImg05.png" }
+      { "type": "image", "src": "/assets/projects/superMarketImg01.webp" },
+      { "type": "image", "src": "/assets/projects/superMarketImg02.webp" },
+      { "type": "image", "src": "/assets/projects/superMarketImg03.webp" },
+      { "type": "image", "src": "/assets/projects/superMarketImg04.webp" },
+      { "type": "image", "src": "/assets/projects/superMarketImg05.webp" }
     ],
     "tags": ["Blender", "Davinci Resolve", "Adobe Photoshop"],
     "category": "3D"
@@ -529,12 +529,12 @@
         "es": "Premiado como Mejor Trabajo de Fin de Grado de temática gallega"
       }
     ],
-    "mainImage": "/assets/projects/larapetasImg03.png",
+    "mainImage": "/assets/projects/larapetasImg03.webp",
     "media": [
-      { "type": "image", "src": "/assets/projects/larapetasImg01.png" },
-      { "type": "image", "src": "/assets/projects/larapetasImg02.png" },
-      { "type": "image", "src": "/assets/projects/larapetasImg03.png" },
-      { "type": "image", "src": "/assets/projects/larapetasImg04.png" }
+      { "type": "image", "src": "/assets/projects/larapetasImg01.webp" },
+      { "type": "image", "src": "/assets/projects/larapetasImg02.webp" },
+      { "type": "image", "src": "/assets/projects/larapetasImg03.webp" },
+      { "type": "image", "src": "/assets/projects/larapetasImg04.webp" }
     ],
     "links": [
       {
@@ -579,14 +579,14 @@
         "es": "Postproducción en Davinci Resolve"
       }
     ],
-    "mainImage": "/assets/projects/chineseNY01.png",
+    "mainImage": "/assets/projects/chineseNY01.webp",
     "media": [
-      { "type": "image", "src": "/assets/projects/chineseNYImg01.png" },
-      { "type": "image", "src": "/assets/projects/chineseNYImg02.png" },
+      { "type": "image", "src": "/assets/projects/chineseNYImg01.webp" },
+      { "type": "image", "src": "/assets/projects/chineseNYImg02.webp" },
       {
         "type": "video",
         "src": "/assets/projects/chineseNYVideo.mp4",
-        "poster": "/assets/projects/chineseNYPoster.png"
+        "poster": "/assets/projects/chineseNYPoster.webp"
       }
     ],
     "tags": ["Blender", "Davinci Resolve", "Adobe Photoshop"],
@@ -630,24 +630,24 @@
         "es": "Edición y montaje en Davinci Resolve"
       }
     ],
-    "mainImage": "/assets/projects/christmas01.png",
+    "mainImage": "/assets/projects/christmas01.webp",
     "media": [
-      { "type": "image", "src": "/assets/projects/christmasImg01.png" },
-      { "type": "image", "src": "/assets/projects/christmasImg02.png" },
-      { "type": "image", "src": "/assets/projects/christmasImg03.png" },
-      { "type": "image", "src": "/assets/projects/christmasImg04.png" },
-      { "type": "image", "src": "/assets/projects/christmasImg05.png" },
-      { "type": "image", "src": "/assets/projects/christmasImg06.png" },
-      { "type": "image", "src": "/assets/projects/christmasImg07.png" },
+      { "type": "image", "src": "/assets/projects/christmasImg01.webp" },
+      { "type": "image", "src": "/assets/projects/christmasImg02.webp" },
+      { "type": "image", "src": "/assets/projects/christmasImg03.webp" },
+      { "type": "image", "src": "/assets/projects/christmasImg04.webp" },
+      { "type": "image", "src": "/assets/projects/christmasImg05.webp" },
+      { "type": "image", "src": "/assets/projects/christmasImg06.webp" },
+      { "type": "image", "src": "/assets/projects/christmasImg07.webp" },
       {
         "type": "video",
         "src": "/assets/projects/christmasVideo01.mp4",
-        "poster": "/assets/projects/christmasPoster01.png"
+        "poster": "/assets/projects/christmasPoster01.webp"
       },
       {
         "type": "video",
         "src": "/assets/projects/christmasVideo02.mp4",
-        "poster": "/assets/projects/christmasPoster02.png"
+        "poster": "/assets/projects/christmasPoster02.webp"
       }
     ],
     "tags": ["Blender", "Davinci Resolve", "Adobe Photoshop", "Zbrush"],
@@ -691,13 +691,13 @@
         "es": "Narrativa visual y composición de la escena"
       }
     ],
-    "mainImage": "/assets/projects/halloween01.png",
+    "mainImage": "/assets/projects/halloween01.webp",
     "media": [
-      { "type": "image", "src": "/assets/projects/halloweenImg01.png" },
-      { "type": "image", "src": "/assets/projects/halloweenImg02.png" },
-      { "type": "image", "src": "/assets/projects/halloweenImg03.png" },
-      { "type": "image", "src": "/assets/projects/halloweenImg04.png" },
-      { "type": "image", "src": "/assets/projects/halloweenImg05.png" }
+      { "type": "image", "src": "/assets/projects/halloweenImg01.webp" },
+      { "type": "image", "src": "/assets/projects/halloweenImg02.webp" },
+      { "type": "image", "src": "/assets/projects/halloweenImg03.webp" },
+      { "type": "image", "src": "/assets/projects/halloweenImg04.webp" },
+      { "type": "image", "src": "/assets/projects/halloweenImg05.webp" }
     ],
     "tags": ["Blender", "Davinci Resolve", "Adobe Photoshop"],
     "category": "3D"
@@ -740,12 +740,12 @@
         "es": "Composición para impacto emocional"
       }
     ],
-    "mainImage": "/assets/projects/valentinesImg01.png",
+    "mainImage": "/assets/projects/valentinesImg01.webp",
     "media": [
-      { "type": "image", "src": "/assets/projects/valentinesImg01.png" },
-      { "type": "image", "src": "/assets/projects/valentinesImg02.png" },
-      { "type": "image", "src": "/assets/projects/valentinesImg03.png" },
-      { "type": "image", "src": "/assets/projects/valentinesImg04.png" }
+      { "type": "image", "src": "/assets/projects/valentinesImg01.webp" },
+      { "type": "image", "src": "/assets/projects/valentinesImg02.webp" },
+      { "type": "image", "src": "/assets/projects/valentinesImg03.webp" },
+      { "type": "image", "src": "/assets/projects/valentinesImg04.webp" }
     ],
     "tags": ["Blender", "Davinci Resolve", "Adobe Photoshop"],
     "category": "3D"
@@ -805,15 +805,15 @@
         "url": "https://guitarstudio.vercel.app/"
       }
     ],
-    "mainImage": "/assets/projects/guitars01.png",
+    "mainImage": "/assets/projects/guitars01.webp",
     "media": [
       {
         "type": "image",
-        "src": "/assets/projects/guitars01.png"
+        "src": "/assets/projects/guitars01.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/guitars02.png"
+        "src": "/assets/projects/guitars02.webp"
       }
     ],
     "category": "Web"
@@ -858,7 +858,7 @@
         "url": "https://www.fiverr.com/loozziasart"
       }
     ],
-    "mainImage": "/assets/projects/fiverr-cake.png",
+    "mainImage": "/assets/projects/fiverr-cake.webp",
     "media": [
       {
         "type": "section",
@@ -878,7 +878,7 @@
       },
       {
         "type": "image",
-        "src": "/assets/projects/fiverr-cake.png"
+        "src": "/assets/projects/fiverr-cake.webp"
       },
       {
         "type": "testimonial",
@@ -903,11 +903,11 @@
       },
       {
         "type": "image",
-        "src": "/assets/projects/fiverr-lowpoly01.png"
+        "src": "/assets/projects/fiverr-lowpoly01.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/fiverr-lowpoly02.png"
+        "src": "/assets/projects/fiverr-lowpoly02.webp"
       },
       {
         "type": "testimonial",
@@ -937,15 +937,15 @@
       },
       {
         "type": "image",
-        "src": "/assets/projects/fiverr-cookies01.png"
+        "src": "/assets/projects/fiverr-cookies01.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/fiverr-cookies02.png"
+        "src": "/assets/projects/fiverr-cookies02.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/fiverr-cookies03.png"
+        "src": "/assets/projects/fiverr-cookies03.webp"
       },
       {
         "type": "testimonial",
@@ -975,7 +975,7 @@
       },
       {
         "type": "image",
-        "src": "/assets/projects/fiverr-spaghetti.png"
+        "src": "/assets/projects/fiverr-spaghetti.webp"
       },
       {
         "type": "testimonial",
@@ -1060,27 +1060,27 @@
         "url": "https://mytrckr.vercel.app"
       }
     ],
-    "mainImage": "/assets/projects/mytrckr01.png",
+    "mainImage": "/assets/projects/mytrckr01.webp",
     "media": [
       {
         "type": "image",
-        "src": "/assets/projects/mytrckr01.png"
+        "src": "/assets/projects/mytrckr01.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/mytrckr02.png"
+        "src": "/assets/projects/mytrckr02.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/mytrckr03.png"
+        "src": "/assets/projects/mytrckr03.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/mytrckr04.png"
+        "src": "/assets/projects/mytrckr04.webp"
       },
       {
         "type": "image",
-        "src": "/assets/projects/mytrckr05.png"
+        "src": "/assets/projects/mytrckr05.webp"
       }
     ],
     "category": "Web"

@@ -3,7 +3,7 @@ import path from "node:path";
 
 async function getPages() {
   const projects = JSON.parse(await readFile("src/data/projects.json", "utf8"));
-  return ["/", ...projects.map((p) => `/projects/${p.slug}`)];
+  return ["/", "/projects", ...projects.map((p) => `/projects/${p.slug}`)];
 }
 const toEs = (p) => (p === "/" ? "/es" : `/es${p}`);
 

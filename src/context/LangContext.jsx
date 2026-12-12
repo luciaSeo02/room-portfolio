@@ -29,9 +29,9 @@ export function useLang() {
     (newLang) => {
       if (newLang === lang) return;
       const target = localizePath(stripLang(location.pathname), newLang);
-      navigate(target + location.hash, { preventScrollReset: true });
+      navigate(target + location.search + location.hash, { preventScrollReset: true });
     },
-    [lang, location.pathname, location.hash, navigate],
+    [lang, location.pathname, location.search, location.hash, navigate],
   );
 
   const localize = useCallback((path) => localizePath(path, lang), [lang]);

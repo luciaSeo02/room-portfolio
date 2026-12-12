@@ -1,17 +1,40 @@
-import { createContext, useContext, useState } from "react";
+import { useCallback } from "react";
+import { useLocation, useNavigate } from "react-router";
 
-const LangContext = createContext();
+export const LANGS = ["en", "es"];
+export const DEFAULT_LANG = "en";
 
-export function LangProvider({ children }) {
-  const [lang, setLang] = useState("en");
+export function getLangFromPath(pathname) {
+  return pathname === "/es" || pathname.startsWith("/es/") ? "es" : DEFAULT_LANG;
+}
 
-  return (
-    <LangContext.Provider value={{ lang, setLang }}>
-      {children}
-    </LangContext.Provider>
-  );
+export function stripLang(pathname) {
+  if (getLangFromPath(pathname) === DEFAULT_LANG) return pathname;
+  return pathname.slice(3) || "/";
+}
+
+export function localizePath(path, lang) {
+  if (lang === DEFAULT_LANG) return path;
+  const [base, hash] = path.split("#");
+  const localized = base === "/" || base === "" ? `/${lang}` : `/${lang}${base}`;
+  return hash !== undefined ? `${localized}#${hash}` : localized;
 }
 
 export function useLang() {
-  return useContext(LangContext);
+  const location = useLocation();
+  const navigate = useNavigate();
+  const lang = getLangFromPath(location.pathname);
+
+  const setLang = useCallback(
+    (newLang) => {
+      if (newLang === lang) return;
+      const target = localizePath(stripLang(location.pathname), newLang);
+      navigate(target + location.hash, { preventScrollReset: true });
+    },
+    [lang, location.pathname, location.hash, navigate],
+  );
+
+  const localize = useCallback((path) => localizePath(path, lang), [lang]);
+
+  return { lang, setLang, localize };
 }

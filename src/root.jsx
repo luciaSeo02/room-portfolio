@@ -1,7 +1,7 @@
-import { Links, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
+import { Links, Meta, Outlet, Scripts, ScrollRestoration, useLocation } from "react-router";
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
-import { LangProvider } from "./context/LangContext";
+import { getLangFromPath } from "./context/LangContext";
 import { SITE_URL } from "./config/site.js";
 import "./style.css";
 
@@ -43,8 +43,10 @@ export function links() {
 }
 
 export function Layout({ children }) {
+  const { pathname } = useLocation();
+
   return (
-    <html lang="en">
+    <html lang={getLangFromPath(pathname)}>
       <head>
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -63,10 +65,10 @@ export function Layout({ children }) {
 
 export default function App() {
   return (
-    <LangProvider>
+    <>
       <Header />
       <Outlet />
       <Footer />
-    </LangProvider>
+    </>
   );
 }

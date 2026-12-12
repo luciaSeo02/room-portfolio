@@ -6,7 +6,10 @@ import projects from "./src/data/projects.json" with { type: "json" };
 export default {
   appDirectory: "src",
   ssr: false,
-  prerender: () => ["/", ...projects.map((p) => `/projects/${p.slug}`)],
+  prerender: () => {
+    const paths = ["/", ...projects.map((p) => `/projects/${p.slug}`)];
+    return [...paths, ...paths.map((p) => (p === "/" ? "/es" : `/es${p}`))];
+  },
 
   async buildEnd({ viteConfig }) {
     const client = viteConfig.build.outDir;

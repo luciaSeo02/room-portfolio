@@ -4,7 +4,6 @@ import projects from "../data/projects.json";
 import ProjectGallery from "../components/ProjectGallery";
 import { Link as LinkIcon } from "lucide-react";
 import SocialLinks from "../components/SocialLinks";
-import ScrollToTop from "../components/ScrollToTop.jsx";
 import { useLang } from "../context/LangContext";
 
 const containerVariants = {
@@ -26,7 +25,6 @@ export default function ProjectDetail() {
 
   return (
     <>
-      <ScrollToTop />
       <motion.section
         className="max-w-5xl mx-auto px-6 py-12"
         variants={containerVariants}

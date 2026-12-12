@@ -2,7 +2,7 @@ import { HashLink } from "react-router-hash-link";
 import { useLang } from "../context/LangContext";
 
 export default function Footer() {
-  const { lang } = useLang();
+  const { lang, localize } = useLang();
 
   const labels = {
     en: { about: "About me", projects: "Projects", contact: "Contact" },
@@ -12,7 +12,7 @@ export default function Footer() {
   return (
     <footer className="bg-gray-900 text-gray-300 py-6">
       <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
-        <HashLink smooth to="/#hero" className="flex items-center">
+        <HashLink smooth to={localize("/#hero")} className="flex items-center">
           <img
             src="/assets/logo03.webp"
             alt="Lucía Seoane Logo"
@@ -22,13 +22,13 @@ export default function Footer() {
           />
         </HashLink>
         <nav className="flex space-x-6 mt-4 md:mt-0">
-          <HashLink smooth to="/#about" className="hover:text-white">
+          <HashLink smooth to={localize("/#about")} className="hover:text-white">
             {labels[lang].about}
           </HashLink>
-          <HashLink smooth to="/#projects" className="hover:text-white">
+          <HashLink smooth to={localize("/#projects")} className="hover:text-white">
             {labels[lang].projects}
           </HashLink>
-          <HashLink smooth to="/#contact" className="hover:text-white">
+          <HashLink smooth to={localize("/#contact")} className="hover:text-white">
             {labels[lang].contact}
           </HashLink>
         </nav>

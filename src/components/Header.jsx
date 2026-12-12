@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
-  const { lang, setLang } = useLang();
+  const { lang, setLang, localize } = useLang();
 
   const labels = {
     en: { about: "About me", projects: "Projects", contact: "Contact" },
@@ -23,7 +23,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 left-0 w-full bg-white/90 backdrop-blur shadow z-50 transition-all">
       <div className="max-w-6xl mx-auto px-4 py-2 flex justify-between items-center">
-        <HashLink smooth to="/#hero" className="flex items-center">
+        <HashLink smooth to={localize("/#hero")} className="flex items-center">
           <img
             src="/assets/logo02.webp"
             alt="Lucía Seoane Logo"
@@ -38,7 +38,7 @@ export default function Header() {
             <HashLink
               key={key}
               smooth
-              to={`/#${key}`}
+              to={localize(`/#${key}`)}
               className="relative nav-link hover:text-blue-500 transition font-medium"
             >
               {label}
@@ -100,7 +100,7 @@ export default function Header() {
                 <li key={key}>
                   <HashLink
                     smooth
-                    to={`/#${key}`}
+                    to={localize(`/#${key}`)}
                     onClick={() => setIsOpen(false)}
                     className="hover:text-blue-500 transition font-medium"
                   >

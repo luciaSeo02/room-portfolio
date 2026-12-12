@@ -6,7 +6,7 @@ export function meta() {
 }
 
 export default function NotFound() {
-  const { lang } = useLang();
+  const { lang, localize } = useLang();
 
   return (
     <section className="max-w-xl mx-auto px-6 py-24 text-center">
@@ -16,7 +16,7 @@ export default function NotFound() {
           ? "Esta página no existe."
           : "This page doesn't exist."}
       </p>
-      <Link to="/" className="text-blue-500 hover:underline">
+      <Link to={localize("/")} className="text-blue-500 hover:underline">
         {lang === "es" ? "Volver al inicio" : "Back to home"}
       </Link>
     </section>

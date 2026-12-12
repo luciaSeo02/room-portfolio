@@ -8,9 +8,9 @@ export default function ProjectCard({
   mainImage,
   tags,
 }) {
-  const { lang } = useLang();
+  const { lang, localize } = useLang();
   return (
-    <Link to={`/projects/${slug}`}>
+    <Link to={localize(`/projects/${slug}`)}>
       <div className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-105 transition-transform duration-300">
         <img
           src={mainImage}

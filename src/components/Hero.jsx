@@ -1,4 +1,4 @@
-import React, { useState, Suspense, lazy } from "react";
+import React, { useState, useEffect, Suspense, lazy } from "react";
 import { Loader } from "@react-three/drei";
 import Popup from "./Popup";
 import popupContent from "../data/popupData.json";
@@ -13,8 +13,11 @@ export default function Hero() {
 
   const { lang } = useLang();
 
-  const hour = new Date().getHours();
-  const isDay = hour >= 7 && hour < 19;
+  const [isDay, setIsDay] = useState(true);
+  useEffect(() => {
+    const hour = new Date().getHours();
+    setIsDay(hour >= 7 && hour < 19);
+  }, []);
   const posterDay = "/assets/renderDay02.webp";
   const posterNight = "/assets/renderNight02.webp";
   const poster = isDay ? posterDay : posterNight;

@@ -1,10 +1,12 @@
 import { defineConfig } from "vite";
-import react from "@vitejs/plugin-react";
+import { reactRouter } from "@react-router/dev/vite";
 
 export default defineConfig({
-  plugins: [react()],
-  base: "/",
-  build: {
-    outDir: "dist",
+  plugins: [reactRouter()],
+  optimizeDeps: {
+    include: ["three", "@react-three/fiber", "@react-three/drei", "@react-spring/three"],
+  },
+  ssr: {
+    noExternal: ["react-country-flag", "react-router-hash-link"],
   },
 });

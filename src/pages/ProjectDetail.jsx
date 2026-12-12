@@ -4,7 +4,23 @@ import projects from "../data/projects.json";
 import ProjectGallery from "../components/ProjectGallery";
 import { Link as LinkIcon } from "lucide-react";
 import SocialLinks from "../components/SocialLinks";
-import { useLang } from "../context/LangContext";
+import { useLang, getLangFromPath } from "../context/LangContext";
+import { seoMeta } from "../config/seo";
+
+export function meta({ params, location }) {
+  const project = projects.find((p) => p.slug === params.slug);
+  if (!project) return [{ title: "404 · Lucía Seoane Loureda" }, { name: "robots", content: "noindex" }];
+
+  const lang = getLangFromPath(location.pathname);
+  return seoMeta({
+    pathname: location.pathname,
+    title: `${project.title[lang]} · Lucía Seoane Loureda`,
+    description: project.shortDescription[lang],
+    image: `/og/${project.slug}.jpg`,
+    imageAlt: project.title[lang],
+    type: "article",
+  });
+}
 
 const containerVariants = {
   hidden: {},

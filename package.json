@@ -6,6 +6,7 @@
   "homepage": "https://luciaseo-portfolio.vercel.app/",
   "scripts": {
     "dev": "react-router dev",
+    "prebuild": "node scripts/og-images.mjs",
     "build": "react-router build",
     "preview": "serve build/client",
     "lint": "eslint .",

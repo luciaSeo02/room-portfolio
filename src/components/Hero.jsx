@@ -25,15 +25,15 @@ export default function Hero() {
   const labels = {
     en: {
       title: "Lucía Seoane Loureda",
-      title2: "Web Developer & 3D Artist",
-      subtitle: "Frontend · React · Three.js · Animation",
+      title2: "Fullstack Developer & 3D Artist",
+      subtitle: "React · Vue · Symfony · Node.js · Three.js",
       explore: "Explore in 3D",
       close: "Close 3D",
     },
     es: {
       title: "Lucía Seoane Loureda",
-      title2: "Desarrolladora Web & Artista 3D",
-      subtitle: "Frontend · React · Three.js · Animation",
+      title2: "Desarrolladora Fullstack & Artista 3D",
+      subtitle: "React · Vue · Symfony · Node.js · Three.js",
       explore: "Explorar en 3D",
       close: "Cerrar 3D",
     },

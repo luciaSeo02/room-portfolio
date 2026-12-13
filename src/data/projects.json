@@ -83,7 +83,7 @@
       "en": "I wanted my portfolio to be more than a simple website, I wanted it to reflect my creativity and passion for interactive experiences. That’s why I decided to create a 3D environment where visitors can explore and discover my projects in a more engaging way. The process challenged me to combine design and development: I worked with optimized 3D models and Three.js rendering while keeping performance in mind. \n\nI also designed the architecture so the site can grow easily: adding new projects, categories, or features only requires updating the data instead of rewriting code. This makes the portfolio flexible and future-proof, so I can keep improving it as I learn new technologies and build more projects. \n\nIt is still a work in progress, but I see it as both a personal experiment and a professional showcase of what I love doing.",
       "es": "Quería que mi portfolio fuera algo más que una simple página web, quería que reflejara mi creatividad y mi pasión por las experiencias interactivas. Por eso decidí crear un entorno 3D donde los visitantes pudieran explorar y descubrir mis proyectos de una forma más atractiva. El proceso me desafió a combinar diseño y desarrollo: trabajé con modelos 3D optimizados y renderizado con Three.js teniendo en cuenta el rendimiento. \n\nTambién diseñé la arquitectura de forma que el sitio pueda crecer fácilmente: añadir nuevos proyectos, categorías u opciones solo requiere actualizar los datos en vez de reescribir el código. Esto hace que el portfolio sea flexible y preparado para el futuro, para poder seguir mejorándolo a medida que aprenda nuevas tecnologías y desarrolle más proyectos. \n\nAún está en proceso, pero lo considero tanto un experimento personal como una muestra profesional de lo que más me apasiona."
     },
-    "tags": ["React", "Three.js", "Tailwind", "JavaScript"],
+    "tags": ["React", "Three.js", "Tailwind CSS", "JavaScript"],
     "techHighlights": [
       {
         "en": "Built with React, Three.js and TailwindCSS",
@@ -130,7 +130,9 @@
         "src": "/assets/projects/portfolioImg03.webp"
       }
     ],
-    "category": "Web"
+    "category": "Web",
+    "featured": true,
+    "order": 5
   },
   {
     "id": 2,
@@ -194,7 +196,7 @@
         "poster": "/assets/projects/hackathonPoster.webp"
       }
     ],
-    "tags": ["React", "SQL", "Nodejs", "Tailwind", "JavaScript"],
+    "tags": ["React", "SQL", "Node.js", "Tailwind CSS", "JavaScript"],
     "category": "Web"
   },
   {
@@ -766,7 +768,7 @@
       "en": "This project is a bilingual portfolio website developed for a local artisan business specializing in handcrafted guitars, restorations, and metal artwork. The platform provides a premium digital presence focused on craftsmanship, minimal design, and custom order management.\n\nThe architecture prioritizes scalability, maintainability, and clean component structure. Visitors can browse service presentations, featured work showcases, and submit custom order requests. The UI is fully responsive, performance-oriented, and includes internationalization support (English / Spanish) with persistent language selection.",
       "es": "Este proyecto es un portfolio bilingüe desarrollado para un negocio artesanal local especializado en guitarras hechas a mano, restauraciones y arte en metal. La plataforma ofrece una presencia digital premium, centrada en la artesanía, un diseño minimalista y la gestión de pedidos personalizados.\n\nLa arquitectura prioriza la escalabilidad, mantenibilidad y una estructura de componentes limpia. Los visitantes pueden explorar los servicios, ver trabajos destacados y enviar solicitudes de pedidos personalizados. La interfaz es totalmente responsive, optimizada para rendimiento, e incluye soporte de internacionalización (inglés/español) con selección de idioma persistente."
     },
-    "tags": ["React", "TypeScript", "TailwindCSS", "Vercel"],
+    "tags": ["React", "TypeScript", "Tailwind CSS", "Vercel"],
     "techHighlights": [
       {
         "en": "Bilingual site with internationalization (English/Spanish)",
@@ -816,7 +818,9 @@
         "src": "/assets/projects/guitars02.webp"
       }
     ],
-    "category": "Web"
+    "category": "Web",
+    "featured": true,
+    "order": 3
   },
   {
     "id": "14",
@@ -988,7 +992,9 @@
         }
       }
     ],
-    "category": "3D"
+    "category": "3D",
+    "featured": true,
+    "order": 4
   },
   {
     "id": 15,
@@ -1083,6 +1089,8 @@
         "src": "/assets/projects/mytrckr05.webp"
       }
     ],
-    "category": "Web"
+    "category": "Web",
+    "featured": true,
+    "order": 1
   }
 ]

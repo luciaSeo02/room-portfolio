@@ -23,6 +23,8 @@ export default function ProjectGrid({ projects }) {
               shortDescription={project.shortDescription}
               mainImage={project.mainImage}
               tags={project.tags}
+              cardTags={project.cardTags}
+              client={project.client}
               lang={lang}
               slug={project.slug}
             />

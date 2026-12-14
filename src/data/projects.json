@@ -819,6 +819,7 @@
       }
     ],
     "category": "Web",
+    "client": true,
     "featured": true,
     "order": 3
   },
@@ -993,6 +994,7 @@
       }
     ],
     "category": "3D",
+    "client": true,
     "featured": true,
     "order": 4
   },
@@ -1090,6 +1092,7 @@
       }
     ],
     "category": "Web",
+    "cardTags": ["Next.js", "NestJS", "TypeScript", "PostgreSQL"],
     "featured": true,
     "order": 1
   }

@@ -11,13 +11,20 @@ const toEs = (p) => (p === "/" ? "/es" : `/es${p}`);
 export default {
   appDirectory: "src",
   ssr: false,
+  future: {
+    v8_middleware: true,
+    v8_splitRouteModules: true,
+    v8_viteEnvironmentApi: true,
+    v8_passThroughRequests: true,
+    v8_trailingSlashAwareDataRequests: true,
+  },
   async prerender() {
     const pages = await getPages();
     return [...pages, ...pages.map(toEs)];
   },
 
   async buildEnd({ viteConfig }) {
-    const client = viteConfig.build.outDir;
+    const client = viteConfig.environments?.client?.build?.outDir ?? viteConfig.build.outDir;
     const site = (viteConfig.env.VITE_SITE_URL ?? "").replace(/\/$/, "");
     const pages = await getPages();
 

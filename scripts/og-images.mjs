@@ -12,7 +12,12 @@ const toOg = (src, name) =>
     .jpeg({ quality: 82, mozjpeg: true })
     .toFile(path.join(OUT, `${name}.jpg`));
 
-await toOg("og-image.png", "home");
+const room = await sharp("public/assets/renderDay02.webp").resize({ height: 630 }).toBuffer({ resolveWithObject: true });
+const side = Math.floor((1200 - room.info.width) / 2);
+await sharp(room.data)
+  .extend({ left: side, right: 1200 - room.info.width - side, extendWith: "copy" })
+  .jpeg({ quality: 82, mozjpeg: true })
+  .toFile(path.join(OUT, "home.jpg"));
 for (const project of projects) await toOg(project.mainImage, project.slug);
 
 console.log(`OG images: ${projects.length + 1} written to ${OUT}/`);
